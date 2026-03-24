@@ -1,0 +1,15 @@
+;; -*- no-byte-compile: t; -*-
+;;; $DOOMDIR/packages.el
+(package! drag-stuff)
+(package! multiple-cursors)
+(package! company)
+(package! gptel)
+(package! verilog-ext)
+(package! copilot-chat :recipe (:host github :repo "chep/copilot-chat.el" :files ("*.el")))
+(package! copilot)
+(package! yasnippet)
+(package! org-bullets)
+(package! format-all)
+(package! visual-fill-column)
+(unpin! org-roam)
+(package! org-roam-ui)
